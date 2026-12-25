@@ -1,0 +1,101 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local third-party binaries (e.g., COLMAP Windows CUDA release)
+tools/
+
+# Datasets, raw videos, extracted frames & archives (never commit large data)
+data/*
+!data/README.md
+!data/.gitkeep
+!data/*/.gitkeep
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+
+# Photogrammetry / COLMAP workspaces & databases
+*.db
+*.db-shm
+*.db-wal
+database.db
+colmap_workspace/
+sparse/
+dense/
+stereo/
+images_undistorted/
+
+# Large 3D geometry & binary reconstruction outputs
+*.ply
+*.obj
+*.mtl
+*.stl
+*.off
+*.glb
+*.gltf
+*.las
+*.laz
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Generated experiment outputs (keep small summary CSVs/charts only if explicitly force-added)
+experiments/results/*
+!experiments/results/.gitkeep
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+tmp/
+scratch/
+
+# Secrets & local environment overrides
+.env
+.env.*
+!.env.example
+
+# IDEs & editors
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Local planning / report documents (kept off git)
+underwater_3d_reconstruction_project_report.md
+docs/TEAM_WORK_SPLIT.md
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
